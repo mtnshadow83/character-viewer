@@ -1,0 +1,148 @@
+{
+  "name": "Theron Ashwick",
+  "player_name": "Alice",
+  "race": "Half-Elf",
+  "class": "Warlock",
+  "subclass": "The Fiend",
+  "level": 7,
+  "background": "Charlatan",
+  "alignment": "Chaotic Neutral",
+  "experience_points": 23000,
+
+  "strength": 8,
+  "dexterity": 14,
+  "constitution": 13,
+  "intelligence": 12,
+  "wisdom": 10,
+  "charisma": 20,
+
+  "armor_class": 14,
+  "initiative_bonus": 2,
+  "speed": 30,
+  "hit_point_max": 52,
+  "hit_point_current": 45,
+  "hit_point_temp": 0,
+  "hit_dice_total": "7d8",
+  "hit_dice_remaining": "5d8",
+
+  "proficiency_bonus": 3,
+  "saving_throw_proficiencies": ["WIS", "CHA"],
+  "skill_proficiencies": ["Arcana", "Deception", "Intimidation", "Persuasion"],
+  "expertise": [],
+
+  "attacks": [
+    {
+      "name": "Eldritch Blast",
+      "atk_bonus": "+8",
+      "damage": "2d10+10 force",
+      "range": "120 ft."
+    },
+    {
+      "name": "Dagger",
+      "atk_bonus": "+5",
+      "damage": "1d4+2 piercing",
+      "range": "20/60 ft."
+    }
+  ],
+
+  "equipment": {
+    "worn": [
+      "Studded leather armor",
+      "Rod of the Pact Keeper +1",
+      "Dagger (2)",
+      "Ring of Protection"
+    ],
+    "carried": [
+      "Dungeoneer's pack",
+      "Component pouch",
+      "Disguise kit",
+      "Fine clothes",
+      "Deck of marked cards"
+    ],
+    "currency": {
+      "cp": 15,
+      "sp": 42,
+      "ep": 0,
+      "gp": 230,
+      "pp": 5
+    }
+  },
+
+  "features": [
+    {
+      "name": "Dark One's Blessing",
+      "source": "class",
+      "description": "When you reduce a hostile creature to 0 hit points, you gain temporary hit points equal to your Charisma modifier + your warlock level."
+    },
+    {
+      "name": "Dark One's Own Luck",
+      "source": "class",
+      "description": "Once per short rest, when you make an ability check or saving throw, you can add a d10 to the roll."
+    },
+    {
+      "name": "Pact of the Blade",
+      "source": "class",
+      "description": "You can use your action to create a pact weapon in your empty hand. You can choose the form each time you create it."
+    },
+    {
+      "name": "Thirsting Blade",
+      "source": "class",
+      "description": "You can attack with your pact weapon twice when you take the Attack action."
+    },
+    {
+      "name": "Agonizing Blast",
+      "source": "class",
+      "description": "When you cast Eldritch Blast, add your Charisma modifier to the damage it deals on a hit."
+    },
+    {
+      "name": "Repelling Blast",
+      "source": "class",
+      "description": "When you hit a creature with Eldritch Blast, you can push the creature up to 10 feet away from you in a straight line."
+    },
+    {
+      "name": "Darkvision",
+      "source": "race",
+      "description": "You can see in dim light within 60 feet as if it were bright light, and in darkness as if it were dim light."
+    },
+    {
+      "name": "Fey Ancestry",
+      "source": "race",
+      "description": "You have advantage on saving throws against being charmed, and magic can't put you to sleep."
+    },
+    {
+      "name": "Skill Versatility",
+      "source": "race",
+      "description": "You gain proficiency in two skills of your choice."
+    }
+  ],
+
+  "armor_proficiencies": ["Light armor"],
+  "weapon_proficiencies": ["Simple weapons"],
+  "tool_proficiencies": ["Disguise kit", "Forgery kit"],
+  "languages": ["Common", "Elvish", "Infernal"],
+
+  "personality_traits": "I pocket anything I see that might have some value. I always have a plan for what to do when things go wrong.",
+  "ideals": "Independence. I am a free spirit — no one tells me what to do.",
+  "bonds": "I owe everything to my patron. The pact that saved my life demands a price I haven't yet paid.",
+  "flaws": "I can't resist a pretty face. I'm convinced that no one could ever fool me the way I fool others.",
+
+  "spellcasting_class": "Warlock",
+  "spellcasting_ability": "CHA",
+  "spell_save_dc": 16,
+  "spell_attack_bonus": 8,
+  "spell_slots": {
+    "pact_level": 4,
+    "pact_slots_total": 2,
+    "pact_slots_remaining": 1
+  },
+  "spells_known": {
+    "cantrips": ["Eldritch Blast", "Minor Illusion", "Prestidigitation"],
+    "1": ["Hex", "Charm Person"],
+    "2": ["Hold Person", "Misty Step"],
+    "3": ["Counterspell", "Fly"],
+    "4": ["Banishment", "Dimension Door"]
+  },
+
+  "campaign": "Greyhawk Reimagined",
+  "source": "SRD 5.1"
+}
